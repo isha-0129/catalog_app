@@ -4,7 +4,7 @@ const List<Product> sampleProducts = [
   Product(
     id: 'p1',
     name: 'Wireless Headphones',
-    price: 79.99,
+    price: 179.99,
     category: 'Audio',
     imagePath: 'assets/images/item1.jpg',
     description:
@@ -22,7 +22,7 @@ const List<Product> sampleProducts = [
   Product(
     id: 'p3',
     name: 'USB-C Hub',
-    price: 39.50,
+    price: 339.50,
     category: 'Accessories',
     imagePath: 'assets/images/item3.jpg',
     description:
@@ -31,7 +31,7 @@ const List<Product> sampleProducts = [
   Product(
     id: 'p4',
     name: 'Smart Desk Lamp',
-    price: 49.00,
+    price: 249.00,
     category: 'Workspace',
     imagePath: 'assets/images/item4.jpg',
     description:
@@ -40,7 +40,7 @@ const List<Product> sampleProducts = [
   Product(
     id: 'p5',
     name: 'Insulated Tumbler',
-    price: 24.99,
+    price: 824.99,
     category: 'Lifestyle',
     imagePath: 'assets/images/item5.jpg',
     description:
@@ -49,7 +49,7 @@ const List<Product> sampleProducts = [
   Product(
     id: 'p6',
     name: 'Laptop Sleeve',
-    price: 29.99,
+    price: 429.99,
     category: 'Bags',
     imagePath: 'assets/images/item6.jpg',
     description:
@@ -58,7 +58,7 @@ const List<Product> sampleProducts = [
   Product(
     id: 'p7',
     name: 'Portable SSD',
-    price: 119.00,
+    price: 1119.00,
     category: 'Storage',
     imagePath: 'assets/images/item7.jpg',
     description:

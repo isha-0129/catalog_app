@@ -39,7 +39,7 @@ class ProductTile extends StatelessWidget {
         ),
       ),
       trailing: Text(
-        '\$${product.price.toStringAsFixed(2)}',
+        '\₱${product.price.toStringAsFixed(2)}',
         style: theme.textTheme.titleMedium?.copyWith(
           color: theme.colorScheme.primary,
           fontWeight: FontWeight.bold,
